@@ -1,0 +1,48 @@
+year,final_revision_thousands,final_revision_pct,final_pct_under_0_05,preliminary_revision_thousands,preliminary_revision_pct,preliminary_pct_under_0_05,final_minus_preliminary_thousands,note
+1979,447,0.5,false,,,,,
+1980,-63,-0.1,false,,,,,
+1981,-349,-0.4,false,,,,,
+1982,-113,-0.1,false,,,,,
+1983,36,,true,,,,,
+1984,353,0.4,false,,,,,
+1985,-3,,true,,,,,
+1986,-467,-0.5,false,,,,,
+1987,-35,,true,,,,,
+1988,-326,-0.3,false,,,,,
+1989,47,,true,,,,,
+1990,-229,-0.2,false,,,,,
+1991,-640,-0.6,false,,,,,
+1992,-59,-0.1,false,,,,,
+1993,263,0.2,false,,,,,
+1994,747,0.7,false,,,,,
+1995,542,0.5,false,,,,,
+1996,57,,true,,,,,
+1997,431,0.4,false,,,,,
+1998,44,,true,,,,,
+1999,258,0.2,false,,,,,
+2000,468,0.4,false,392,0.3,false,76,
+2001,-123,-0.1,false,-76,-0.1,false,-47,
+2002,-203,-0.2,false,-284,-0.2,false,81,SIC to NAICS conversion (support activities for animal production removed from scope); federal government levels re-derived from QCEW
+2003,-122,-0.1,false,-145,-0.1,false,23,
+2004,203,0.2,false,236,0.2,false,-33,
+2005,-158,-0.1,false,-191,-0.1,false,33,
+2006,752,0.6,false,810,0.6,false,-58,
+2007,-293,-0.2,false,-297,-0.2,false,4,
+2008,-89,-0.1,false,-21,,true,-68,
+2009,-902,-0.7,false,-824,-0.6,false,-78,
+2010,-378,-0.3,false,-366,-0.3,false,-12,"Other federal government reconstructed for 2010 Census temporary workers (about 4,000 added)"
+2011,162,0.1,false,192,0.1,false,-30,"13 industries added for noncovered employment (95,000 added to the benchmark level)"
+2012,424,0.3,false,386,0.3,false,38,
+2013,-119,-0.1,false,-124,-0.1,false,5,"Several series reconstructed, including about 466,000 moved from private households into scope"
+2014,67,,true,7,,true,60,
+2015,-172,-0.1,false,-208,-0.1,false,36,"Services for the elderly reconstructed (27,000 lower); revision against the originally published level was -199,000"
+2016,-81,-0.1,false,-150,-0.1,false,69,
+2017,135,0.1,false,95,0.1,false,40,"Security guards series reconstructed (3,000 higher); revision against the originally published level was 138,000"
+2018,-16,,true,43,,true,-59,
+2019,-489,-0.3,false,-501,-0.3,false,12,"Rail double count of 16,000 removed; revision against the originally published level was -505,000"
+2020,-121,-0.1,false,-173,-0.1,false,52,
+2021,-7,,true,-166,-0.1,false,159,
+2022,506,0.3,false,462,0.3,false,44,"Several series reconstructed, including an imputed level for services for the elderly (about 83,000 higher)"
+2023,-187,-0.1,false,-306,-0.2,false,119,
+2024,-598,-0.4,false,-818,-0.5,false,220,"About 50,000 recoded from computer manufacturing to managing offices"
+2025,-861,-0.5,false,-911,-0.6,false,50,"About 83,200 taxi and limousine employment left out of the revision amount; central bank employment moved to commercial banking"
