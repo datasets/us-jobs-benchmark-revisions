@@ -47,7 +47,7 @@ pkg = {
         "spec": {
             "height": 360, "marginLeft": 55,
             "x": {"tickFormat": "d", "label": None},
-            "y": {"grid": True, "label": "Revision (thousands of jobs)"},
+            "y": {"grid": True, "label": "Revision (thousands of jobs)", "domain": [-1000, 800]},
             "marks": [
                 {"type": "ruleY", "staticData": [{"y": 0}], "y": "y", "stroke": "#6b7280"},
                 {"type": "ruleX", "x": "year", "y1": 0, "y2": "final_revision_thousands", "stroke": "#111827"},
