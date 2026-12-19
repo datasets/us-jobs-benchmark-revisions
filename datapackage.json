@@ -124,7 +124,11 @@
         "marginLeft": 55,
         "x": {
           "tickFormat": "d",
-          "label": null
+          "label": null,
+          "domain": [
+            1978,
+            2026
+          ]
         },
         "y": {
           "grid": true,
