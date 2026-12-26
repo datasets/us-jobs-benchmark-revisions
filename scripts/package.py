@@ -41,7 +41,7 @@ pkg = {
     "views": [{
         "name": "final-revisions",
         "title": "The 2025 benchmark cut 861,000 jobs from the US payroll count, the biggest cut since 2009",
-        "description": "Final benchmark revision to US total nonfarm employment each March, thousands of jobs, 1979 to 2025. Below zero means the monthly survey had counted too many jobs. The cut was 902,000 in 2009, 598,000 in 2024 and 861,000 in 2025.",
+        "description": "Final benchmark revision to US total nonfarm employment each March, thousands of jobs, since 1979. Below zero means the monthly survey had counted too many jobs. The cut was 902,000 in 2009, 598,000 in 2024 and 861,000 in 2025.",
         "resourceName": "benchmark-revisions",
         "specType": "plot",
         "spec": {
