@@ -16,6 +16,8 @@ The March 2025 benchmark cut 861,000 jobs from the US payroll count, the biggest
 - **Revisions are net of scope changes.** BLS removes the effect of changes in what the survey covers; the notes list the years with reconstructions, and for 2015, 2017 and 2019 the revision against the originally published level was slightly different.
 - **Percent under 0.05% is blank.** Where BLS shows "less than 0.05 percent" the percent column is blank and flagged; the thousands column always has the number.
 
+- **The newest preliminary figure isn't here.** BLS adds a year to this table only once the final revision is out. Its [August 2026 preliminary estimate](https://www.bls.gov/news.release/archives/prebmk_08282026.htm) for March 2026 will appear here with the final figure, due in February 2027.
+
 ## Source and licence
 
 US Bureau of Labor Statistics, [CES Technical Note](https://www.bls.gov/web/empsit/cestn.htm), Table 5: CES total nonfarm preliminary and final benchmark revisions, retrieved 18 December 2026; the page is archived in `archive/`.
@@ -26,4 +28,4 @@ Changes made here: the HTML table turned into CSV, BLS's "less than 0.05 percent
 
 ## Upkeep
 
-Living, updated annually. BLS publishes each final benchmark in February and the next preliminary estimate in August or September; a GitHub Action (`.github/workflows/update.yml`) runs on the 10th of each month, re-downloads the table, rebuilds `data/`, runs the data gate and commits, and opens an issue so the figures quoted here and in the chart are updated.
+Living, updated annually. BLS publishes each final benchmark in February; a GitHub Action (`.github/workflows/update.yml`) runs on the 10th of each month, re-downloads the table, rebuilds `data/`, runs the data gate and commits, and opens an issue so the figures quoted here and in the chart are updated.
