@@ -2,7 +2,7 @@ The March 2025 benchmark cut 861,000 jobs from the US payroll count, the biggest
 
 ## What stands out
 
-- **Two big cuts in a row.** The benchmark lowered March employment by 598,000 in 2024 and 861,000 in 2025, 1.5 million together. Only 2009 (902,000) was a bigger cut than 2025.
+- **Two big cuts in a row.** The benchmark lowered March employment by 598,000 in 2024 and 861,000 in 2025, 1.5 million together. Only 2009 (902,000) was a bigger cut than 2025. These figures are not seasonally adjusted; news reports gave the [seasonally adjusted cut for 2025, 898,000](https://www.bls.gov/ces/publications/benchmark/ces-benchmark-revision-2025.pdf).
 - **A typical revision is about 280,000 either way.** Since 1979 the average size of the final revision, up or down, is 280,000 jobs; 28 of the 47 revisions were down. The biggest upward revisions were 2006 (752,000) and 1994 (747,000).
 - **The late-summer preview is close.** Since 2000 the preliminary revision has been within 220,000 of the final one; in 2025 it was 911,000 against 861,000 final.
 
