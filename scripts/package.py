@@ -46,7 +46,7 @@ pkg = {
         "specType": "plot",
         "spec": {
             "height": 360, "marginLeft": 55,
-            "x": {"tickFormat": "d", "label": None},
+            "x": {"tickFormat": "d", "label": None, "domain": [1978, 2030]},
             "y": {"grid": True, "label": "Revision (thousands of jobs)", "domain": [-1000, 800]},
             "marks": [
                 {"type": "ruleY", "staticData": [{"y": 0}], "y": "y", "stroke": "#6b7280"},
